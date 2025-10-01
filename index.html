@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>치매(Dementia)에 대한 모든 것</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #f8fafc;
+            color: #334155;
+        }
+        .hero {
+            background: linear-gradient(rgba(30, 64, 175, 0.8), rgba(30, 64, 175, 0.8)), url('https://placehold.co/1200x400/e2e8f0/64748b?text=Brain+Health') no-repeat center center/cover;
+            color: white;
+        }
+        .main-title {
+            font-weight: 900;
+            font-size: 3.5rem;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+        }
+        .section-title {
+            font-weight: 900;
+            font-size: 2.5rem;
+            color: #1e3a8a;
+            text-align: center;
+            margin-bottom: 2.5rem;
+            scroll-margin-top: 100px;
+        }
+        .card {
+            background-color: white;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            padding: 2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .icon-bg {
+            background-color: #dbeafe;
+            border-radius: 50%;
+            width: 72px;
+            height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin: 0 auto 1rem;
+        }
+        .tag {
+            display: inline-block;
+            background-color: #e0e7ff;
+            color: #3730a3;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-weight: 700;
+            font-size: 0.875rem;
+        }
+        .highlight-text {
+            font-weight: 700;
+            color: #1d4ed8;
+        }
+        li svg {
+            flex-shrink: 0;
+        }
+        .nav {
+            position: sticky;
+            top: 0;
+            background-color: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            z-index: 50;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            padding: 1rem 0;
+        }
+        .nav-link {
+            font-weight: 700;
+            color: #475569;
+            transition: color 0.3s;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+        }
+        .nav-link:hover {
+            color: #1e3a8a;
+            background-color: #e0e7ff;
+        }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <!-- Hero Section -->
+    <header class="hero py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="main-title mb-4">치매(Dementia)</h1>
+            <p class="text-xl max-w-3xl mx-auto">안산대학교 물리치료학과 심경섭 교수</p>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="nav">
+        <div class="container mx-auto px-6 flex justify-center space-x-2 md:space-x-4">
+            <a href="#definition" class="nav-link">정의</a>
+            <a href="#alzheimer" class="nav-link">알츠하이머병</a>
+            <a href="#symptoms" class="nav-link">임상 양상</a>
+            <a href="#diagnosis" class="nav-link">진단 평가</a>
+            <a href="#intervention" class="nav-link">중재 방법</a>
+        </div>
+    </nav>
+
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-16">
+
+        <!-- 1. 치매의 정의와 현황 -->
+        <section id="definition" class="mb-20">
+            <h2 class="section-title">1. 치매(Dementia)의 정의와 현황</h2>
+            <div class="grid md:grid-cols-2 gap-8 items-stretch">
+                <div class="card">
+                    <h3 class="font-bold text-2xl text-gray-800 mb-4">치매란 무엇인가?</h3>
+                    <p class="mb-4">정상적으로 일상생활을 하던 사람에게 후천적 원인으로 기억력을 비롯한 여러 인지기능에 장애가 발생하는 상태를 말합니다. 이는 단순한 노화 현상이 아닌, 다양한 원인으로 뇌세포가 손상되어 발생하는 <span class="highlight-text">뇌질환</span>입니다.</p>
+                    <div class="bg-blue-50 p-4 rounded-lg">
+                        <h4 class="font-bold text-lg mb-2">핵심 진단 기준</h4>
+                        <p>언어, 기억, 시공간, 인격, 인지 능력 등 <strong>3가지 이상의 정신 활동 영역</strong>에 복합적이고 지속적인 장애가 발생하여 일상생활에 심각한 지장을 초래합니다.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="font-bold text-2xl text-gray-800 mb-4">대한민국 치매 현황</h3>
+                    <p class="text-center mb-4 font-semibold text-gray-600">급속한 고령화로 인해 치매 환자 수는 약 20년 주기로 2배씩 증가할 것으로 예측됩니다.</p>
+                    <div class="flex justify-around items-center text-center my-6">
+                        <div><p class="text-3xl font-bold text-blue-600">83만</p><p class="font-semibold">2020년</p></div>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                        <div><p class="text-3xl font-bold text-blue-600">136만</p><p class="font-semibold">2030년</p></div>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                        <div><p class="text-3xl font-bold text-blue-600">302만</p><p class="font-semibold">2050년</p></div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg text-center mb-2">치매 유형별 분포</h4>
+                        <div class="w-full bg-gray-200 rounded-full h-6"><div class="bg-blue-600 h-6 rounded-full text-white text-center font-bold text-sm leading-6" style="width: 74%">알츠하이머 (74%)</div></div>
+                        <div class="w-full bg-gray-200 rounded-full h-6 mt-2"><div class="bg-orange-400 h-6 rounded-full text-white text-center font-bold text-sm leading-6" style="width: 11%">혈관성 (11%)</div></div>
+                        <div class="w-full bg-gray-200 rounded-full h-6 mt-2"><div class="bg-gray-500 h-6 rounded-full text-white text-center font-bold text-sm leading-6" style="width: 15%">기타 (15%)</div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 알츠하이머병의 발병 기전 -->
+        <section id="alzheimer" class="mb-20">
+            <h2 class="section-title">2. 알츠하이머병의 핵심 발병 기전</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 아밀로이드 반 -->
+                <div class="card border-t-4 border-red-500">
+                    <h3 class="font-bold text-2xl text-red-700 mb-4">아밀로이드 반 (Amyloid Plaque)</h3>
+                    <div class="space-y-4">
+                        <p><span class="tag bg-red-100 text-red-800">발생 위치</span> : 신경세포 **바깥**</p>
+                        <p><span class="tag bg-red-100 text-red-800">주요 성분</span> : 베타 아밀로이드 (Beta-amyloid) 단백질</p>
+                        <div>
+                            <h4 class="font-bold text-lg mb-2">형성 과정</h4>
+                            <p class="pl-4 border-l-2 border-red-200">베타 아밀로이드 단백질이 비정상적으로 생성되거나 분해되지 않고 서로 뭉쳐 딱딱한 침착물(반)을 형성합니다.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg mb-2">뇌에 미치는 영향</h4>
+                            <ul class="list-disc list-inside space-y-2 text-red-900">
+                                <li>신경세포 간의 신호 전달 방해</li>
+                                <li>뇌의 만성적인 염증 반응 유발</li>
+                                <li>신경세포를 직접적으로 파괴하는 독성 작용</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- 신경섬유 매듭 -->
+                <div class="card border-t-4 border-indigo-500">
+                    <h3 class="font-bold text-2xl text-indigo-700 mb-4">신경섬유 매듭 (Neurofibrillary Tangle)</h3>
+                    <div class="space-y-4">
+                        <p><span class="tag bg-indigo-100 text-indigo-800">발생 위치</span> : 신경세포 **안**</p>
+                        <p><span class="tag bg-indigo-100 text-indigo-800">주요 성분</span> : 타우 (Tau) 단백질</p>
+                        <div>
+                            <h4 class="font-bold text-lg mb-2">형성 과정</h4>
+                            <p class="pl-4 border-l-2 border-indigo-200">신경세포의 골격을 유지하던 타우 단백질에 과인산화가 일어나 구조가 변형되면서, 서로 엉켜 매듭을 형성합니다.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg mb-2">뇌에 미치는 영향</h4>
+                            <ul class="list-disc list-inside space-y-2 text-indigo-900">
+                                <li>세포 내 영양분과 신호 물질의 이동 통로 파괴</li>
+                                <li>신경세포의 구조적 골격을 붕괴시킴</li>
+                                <li>최종적으로 신경세포의 사멸을 초래</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 bg-yellow-100 border-l-4 border-yellow-500 text-yellow-700 p-4 rounded-md" role="alert">
+                <p class="font-bold">결론</p>
+                <p>이 두 가지 비정상 단백질의 축적이 기억을 담당하는 해마 영역에서 시작되어 점차 뇌 전체로 퍼져나가면서 알츠하이머병이 진행됩니다.</p>
+            </div>
+        </section>
+
+        <!-- 3. 임상 양상 상세 -->
+        <section id="symptoms" class="mb-20">
+            <h2 class="section-title">3. 치매의 주요 임상 양상 (증상)</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card">
+                    <h3 class="font-bold text-2xl text-gray-800 mb-4">인지적 장애</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.546-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg><div><strong>기억력 장애:</strong> 최근 일어난 사건이나 대화 내용을 잊는 것이 전형적인 초기 증상입니다.</div></li>
+                        <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg><div><strong>지남력 상실:</strong> 시간, 장소, 사람에 대한 감각을 점차 잃어버려 길을 잃거나 사람을 못 알아볼 수 있습니다.</div></li>
+                        <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" /></svg><div><strong>언어 장애:</strong> 물건 이름이 떠오르지 않거나, 말수가 줄고, 이해력이 떨어집니다.</div></li>
+                        <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" /></svg><div><strong>실행기능 장애:</strong> 계획, 순서 정하기, 문제 해결 등 복잡한 사고와 과제 처리에 어려움을 느낍니다.</div></li>
+                    </ul>
+                </div>
+                 <div class="card">
+                    <h3 class="font-bold text-2xl text-gray-800 mb-4">정신행동장애 (BPSD: Behavioral and Psychological Symptoms of Dementia)</h3>
+                    <ul class="space-y-3">
+                         <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v.01" /></svg><div><strong>망상/환각:</strong> 누군가 물건을 훔쳤다는 '도둑망상'이 흔하며, 헛것을 보거나(환시) 듣는(환청) 증상이 나타날 수 있습니다.</div></li>
+                        <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg><div><strong>우울/불안:</strong> 의욕 상실, 슬픔, 초조감, 막연한 불안, 공포 등의 감정 변화가 흔하게 동반됩니다.</div></li>
+                        <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg><div><strong>초조/반복행동:</strong> 이유 없이 집안을 배회하거나, 같은 질문이나 행동을 끊임없이 반복합니다.</div></li>
+                        <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg><div><strong>기타:</strong> 무감동, 공격성, 수면장애, 식욕 변화 등 다양한 증상이 나타날 수 있습니다.</div></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 4. 진단 평가 상세 -->
+        <section id="diagnosis" class="mb-20">
+            <h2 class="section-title">4. 치매의 진단 평가</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card">
+                    <h3 class="font-bold text-2xl text-gray-800 mb-4">임상 평가 (Clinical Assessment)</h3>
+                    <p class="mb-4">문진과 표준화된 검사를 통해 환자의 인지 기능 수준과 치매의 중증도를 객관적으로 평가합니다.</p>
+                    <ul class="space-y-4">
+                        <li><strong class="text-blue-600">간이 정신상태 검사 (MMSE: Mini-Mental State Examination):</strong> 지남력, 기억력, 주의집중력, 언어기능 등을 5~10분 내에 평가하는 대표적인 선별 검사입니다.</li>
+                        <li><strong class="text-blue-600">임상치매평가척도 (CDR: Clinical Dementia Rating):</strong> 기억력, 지남력, 판단력 등 6가지 영역을 평가하여 치매 중증도를 0(정상)에서 3(중증)까지 5단계로 구분합니다.</li>
+                        <li><strong class="text-blue-600">전반적 퇴행척도 (GDS: Global Deterioration Scale):</strong> 퇴행성 치매의 단계를 7단계로 나누어 인지 기능 저하의 심각도를 평가합니다.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 class="font-bold text-2xl text-gray-800 mb-4">의학적 검사 (Medical Imaging)</h3>
+                    <p class="mb-4">뇌 영상 검사를 통해 뇌의 구조적, 기능적 변화를 직접 관찰하여 치매의 원인을 감별하고 진단의 정확도를 높입니다.</p>
+                    <ul class="space-y-4">
+                        <li><strong class="text-blue-600">CT / MRI (Magnetic Resonance Imaging):</strong> 뇌의 위축, 뇌경색, 뇌출혈, 뇌종양 등 구조적인 이상을 확인하는 데 필수적인 검사입니다.</li>
+                        <li><strong class="text-blue-600">PET (Positron Emission Tomography):</strong> 뇌의 포도당 대사 기능 저하(FDG-PET)나 알츠하이머병의 원인 물질인 아밀로이드 단백질의 침착(아밀로이드 PET)을 시각적으로 확인하여 조기 진단에 활용합니다.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. 중재 방법 상세 -->
+        <section id="intervention" class="mb-20">
+            <h2 class="section-title">5. 다각적 중재 방법 상세</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 운동치료 -->
+                <div class="card">
+                    <div class="icon-bg"><svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg></div>
+                    <h3 class="text-xl font-bold text-center mb-2">운동치료</h3>
+                    <p class="text-center text-gray-600">신체 기능을 유지하고 합병증을 예방하기 위해 치매 단계별로 맞춤형 접근이 필요합니다.</p>
+                    <ul class="mt-4 space-y-2">
+                        <li class="flex"><strong class="w-1/4">초기:</strong><span>균형 훈련, 손-눈 협응력 훈련으로 일상생활 기능 유지</span></li>
+                        <li class="flex"><strong class="w-1/4">중기:</strong><span>일상과 연관된 능동적인 훈련을 격려, 필요시 보조</span></li>
+                        <li class="flex"><strong class="w-1/4">말기:</strong><span>관절 변형 예방을 위한 수동운동 및 스트레칭 필수</span></li>
+                    </ul>
+                </div>
+                <!-- 인지기능훈련 -->
+                <div class="card">
+                    <div class="icon-bg"><svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg></div>
+                    <h3 class="text-xl font-bold text-center mb-2">인지기능훈련</h3>
+                    <p class="text-center text-gray-600">남아있는 인지 기능을 최대한 활용하고 저하 속도를 늦추는 것을 목표로 합니다.</p>
+                    <ul class="mt-4 list-disc list-inside">
+                        <li><strong>기억력 훈련:</strong> 정보 반복 학습, 메모장 등 외부 보조도구 사용, 시각적 상상 기법 활용</li>
+                        <li><strong>컴퓨터화 훈련:</strong> 환자가 스스로 학습하고 즉각적인 피드백을 받는 장점</li>
+                    </ul>
+                </div>
+                <!-- 유산소 운동 -->
+                <div class="card">
+                    <div class="icon-bg"><svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg></div>
+                    <h3 class="text-xl font-bold text-center mb-2">유산소 운동</h3>
+                    <p class="text-center text-gray-600">걷기, 자전거 타기 등 개인의 수준에 맞는 유산소 운동은 인지장애 악화 예방과 재활 효과를 높일 수 있습니다.</p>
+                </div>
+                <!-- 물리적 인자치료 -->
+                <div class="card">
+                    <div class="icon-bg"><svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2h8a2 2 0 002-2v-1a2 2 0 012-2h1.945M7.881 4.002l-.025.025A2 2 0 017 6v1a2 2 0 002 2h4a2 2 0 002-2V6a2 2 0 01-1.121-1.899l-.025-.025" /></svg></div>
+                    <h3 class="text-xl font-bold text-center mb-2">물리적 인자치료</h3>
+                    <p class="text-center text-gray-600">온열, 전기 치료 등을 이용해 근골격계 통증을 완화하고 신체를 이완시키는 것을 목표로 합니다. 환자의 지각 저하를 고려하여 화상 등에 각별한 주의가 필요합니다.</p>
+                </div>
+                <!-- 일상생활활동 훈련 -->
+                <div class="card">
+                    <div class="icon-bg"><svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg></div>
+                    <h3 class="text-xl font-bold text-center mb-2">일상생활활동(ADL: Activities of Daily Living) 훈련</h3>
+                    <p class="text-center text-gray-600">식사, 옷 입기, 위생 관리 등 기본적인 일상생활의 독립성을 최대한 유지하고 향상시키는 것을 목표로 훈련합니다.</p>
+                </div>
+                <!-- 작업치료 -->
+                <div class="card">
+                    <div class="icon-bg"><svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.085a2 2 0 00-1.736.93L5.5 8m7 2H5.5" /></svg></div>
+                    <h3 class="text-xl font-bold text-center mb-2">작업치료</h3>
+                    <p class="text-center text-gray-600">회상, 신체활동, 다감각자극 등 의미 있는 활동을 통해 환자의 자립을 지원하고 '인간다움'을 회복시켜 삶의 질을 높이는 포괄적인 치료입니다.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white text-center py-6">
+        <p>&copy; 안산대학교 물리치료학과. All rights reserved.</p>
+        <p class="text-sm text-gray-400 mt-1">본 자료는 교육 목적으로 제작되었습니다.</p>
+    </footer>
+
+</body>
+</html>
+
+
+
